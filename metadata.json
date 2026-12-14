@@ -1,0 +1,6 @@
+{
+  "name": "ARTOC Nigeria Limited",
+  "description": "Luxury cosmetics and natural skincare essentials from ARTOC Nigeria Limited, Lagos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
