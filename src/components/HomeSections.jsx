@@ -40,7 +40,7 @@ export function FeaturedCollectionSection({
   onToggleSave,
   recentlyAddedId,
 }) {
-  const featured = PRODUCTS.filter((p) => p.featured).slice(0, 6);
+  const featured = PRODUCTS.filter((p) => p.featured).slice(0, 9);
 
   return (
     <section id="featured-collection" className="bg-white py-20 md:py-28">
